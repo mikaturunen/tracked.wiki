@@ -2,7 +2,7 @@ Look at the navigation for further links.
 
 ## Development
 
-* [Running local development environment](https://github.com/mikaturunen/tracked/blob/master/README.md)
+* [Running local development environment](https://github.com/mikaturunen/tracked/tree/master#running-local-development-environment)
 
 ## Project details 
 
@@ -13,4 +13,3 @@ Look at the navigation for further links.
 ## Other links
 
 * [Collaborating](https://github.com/mikaturunen/tracked/wiki/Git-and-delpoyment-model)
-* 
