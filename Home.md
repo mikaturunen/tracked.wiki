@@ -1,5 +1,9 @@
 Look at the navigation for further links.
 
+## Development
+
+* [Running local development environment](https://github.com/mikaturunen/tracked/blob/master/README.md)
+
 ## Project details 
 
 * [Project kanban](https://github.com/mikaturunen/tracked/projects/1)
@@ -9,3 +13,4 @@ Look at the navigation for further links.
 ## Other links
 
 * [Collaborating](https://github.com/mikaturunen/tracked/wiki/Git-and-delpoyment-model)
+* 
