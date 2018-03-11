@@ -26,3 +26,38 @@ User can navigate into the application.
 * For now we are serving the front components from the same node.js application as the API's themselves.
   * Why? Because we are going to just throw it running into Heroku and kind of fire-and-forget the infra. We do not want to start setting up anything fancy at this stage. Just simple Heroku workers to churn on it. 
   * Optional way of doing it would be for example to deploy static assets to S3, use EC2 to run the app and spin onwards from there but this will do for now. Simplicity = speed, at this point.
+
+### 2 User can login 
+#### Issue
+https://github.com/mikaturunen/tracked/issues/5
+#### Story
+#### Acceptance criteria
+#### Developer notes
+
+### 3 User can logout 
+#### Issue
+* https://github.com/mikaturunen/tracked/issues/6
+#### Story
+#### Acceptance criteria
+#### Developer notes
+
+### 4 User can register
+#### Issue
+* https://github.com/mikaturunen/tracked/issues/7
+#### Story
+#### Acceptance criteria
+#### Developer notes
+
+### 5 User session expires
+#### Issue
+* https://github.com/mikaturunen/tracked/issues/8
+#### Story
+#### Acceptance criteria
+#### Developer notes
+
+### 6 User can log hours
+#### Issue
+* https://github.com/mikaturunen/tracked/issues/9
+#### Story
+#### Acceptance criteria
+#### Developer notes
