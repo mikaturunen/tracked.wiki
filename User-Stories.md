@@ -7,6 +7,7 @@ Why am I not using a table to write the user stories down? The acceptance criter
 
 ### 1 User can navigate into the application
 #### Issue
+* https://github.com/mikaturunen/tracked/issues/2
 
 #### Story
 User can navigate into the application.
