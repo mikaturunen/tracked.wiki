@@ -26,6 +26,7 @@ User can navigate into the application.
 * For now we are serving the front components from the same node.js application as the API's themselves.
   * Why? Because we are going to just throw it running into Heroku and kind of fire-and-forget the infra. We do not want to start setting up anything fancy at this stage. Just simple Heroku workers to churn on it. 
   * Optional way of doing it would be for example to deploy static assets to S3, use EC2 to run the app and spin onwards from there but this will do for now. Simplicity = speed, at this point.
+* use `koa-static` for serving the static assets, create the typescript compatible react-redux build chain into `/release` directory where the node.js app can serve them.
 
 ### 2 User can login 
 #### Issue
