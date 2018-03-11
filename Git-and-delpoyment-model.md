@@ -15,6 +15,6 @@ As this is a hobby hookey-boogey project, I'm not going to start configuring the
 
 ### Issues
 
-* This can potentially mean that if we are not careful, we can get broken code into `master``
+* This can potentially mean that if we are not careful, we can get broken code into `master`
 * This is completely okay as we know this and this model keeps the dev work super simple and allows us move forward faster
 * We will update the model into a more complex model if we need to
